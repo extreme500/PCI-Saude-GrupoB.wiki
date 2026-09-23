@@ -6,4 +6,4 @@
 # Dia 22/09
 ## Gabriel
 - Discuti com o Gemini algumas ideias de tentativa de aplicação do Planning (pra não ser simplesmente "crie uma rota" e nós percebermos que não funciona). Acredito ter encontrado uma opção em que Planning se torna válido, e faz sentido utilizá-lo.
-- Iniciei a realização de um protótipo, com a ajuda do Claude.
+- Expandi a discussão com o Claude, reforçando uma possível ideia para o projeto, e iniciei a realização de um protótipo, com a ajuda dele.

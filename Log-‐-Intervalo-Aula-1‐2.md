@@ -7,3 +7,7 @@
 ## Gabriel
 - Discuti com o Gemini algumas ideias de tentativa de aplicação do Planning (pra não ser simplesmente "crie uma rota" e nós percebermos que não funciona). Acredito ter encontrado uma opção em que Planning se torna válido, e faz sentido utilizá-lo.
 - Expandi a discussão com o Claude, reforçando uma possível ideia para o projeto, e iniciei a realização de um protótipo, com a ajuda dele.
+
+# Dia 24/09
+## Gabriel
+- Montei a apresentação de slides pro dia 25/09 e separei a bibliografia do trabalho usada.

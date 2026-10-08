@@ -1,7 +1,7 @@
 # Dia 03/10
 ## Gabriel
 - Pedi ao Claude uma busca na literatura para confirmar se apenas a proposta de usar um algoritmo qualquer no passo 3 do pipeline já era algo inédito. Essa parte não era: embutir regra legal em algoritmo de roteamento já existe há anos (jornada de motoristas na União Europeia), e a arquitetura "rota já pronta, depois verifica a norma" faz parte justamente do Truck Driver Scheduling Problem. 
--  Contudo, nesse sentido, não achamos ninguém que faça isso com a Lei 11.350 e com o passo a passo dentro da visita, e a nossa contribuição é ter medido o custo de manutenção, que a literatura só comenta sem quantificar, além de usar planning como algoritmo, que traz consigo uma facilidade de implementação, já que para outros algoritmos, a cada regra nova adicionada seria necessária uma edição manual (enquanto que pro planejamento isso acontece de forma "automática").
+  - Contudo, nesse sentido, não achamos ninguém que faça isso com a Lei 11.350 e com o passo a passo dentro da visita, e a nossa contribuição é ter medido o custo de manutenção, que a literatura só comenta sem quantificar, além de usar planning como algoritmo, que traz consigo uma facilidade de implementação, já que para outros algoritmos, a cada regra nova adicionada seria necessária uma edição manual (enquanto que pro planejamento isso acontece de forma "automática").
 - Implementei com o Claude a realimentação do passo 3 para o passo 2: quando o planning prova que a rota não serve, a camada geométrica gera outra e tenta de novo.
 - Geramos também um mapa real da rota e uma demonstração em HTML que mostra o pipeline passo a passo, da microárea inteira até o roteiro final.
 

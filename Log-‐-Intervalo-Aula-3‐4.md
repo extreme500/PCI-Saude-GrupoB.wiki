@@ -17,3 +17,11 @@
 # Dia 07/10
 ## Gabriel
 - Pedi uma cópia da apresentação em .pptx, para podermos editar e como plano B se a máquina da apresentação não abrir o HTML, mais um arquivo separado que é só o slide da demonstração.
+
+# Dia 08/10
+## Gabriel
+- Revisei o texto dos slides e corrigi todo o conteúdo necessário, deixando uma base dos slides pronta.
+
+## Izadora
+- Terminou de estruturar e montar todos os slides da apresentação de forma esteticamente adequada e organizada.
+

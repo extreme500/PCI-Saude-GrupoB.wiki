@@ -3,5 +3,5 @@ Essa Wiki atua como um diário de logs do progresso e feitos de cada participant
 
 # Membros
 * Gabriel Pieruccini Knopp - 00594975
-* Arthur Andrade -
+* Arthur Andrade - 00588758
 * Izadora - 599269
